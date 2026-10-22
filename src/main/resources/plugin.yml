@@ -1,4 +1,4 @@
 name: Fireroof
-version: '${project.version}'
-main: org.mr_catcraft.fireroof.Fireroof
-api-version: '1.20'
+version: '1.0.0'
+main: mr_catcraft.Fireroof
+api-version: '1.16'

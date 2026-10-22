@@ -1,4 +1,4 @@
-package org.mr_catcraft.fireroof;
+package mr_catcraft;
 
 import org.bukkit.Particle;
 import org.bukkit.World;
@@ -40,7 +40,7 @@ public class Fireroof extends JavaPlugin implements Listener {
     }
 
     private void ignitePlayer(Player player) {
-        player.setFireTicks(20);
+        player.setFireTicks(20); // Set player on fire for 1 second
         player.getWorld().spawnParticle(Particle.FLAME, player.getLocation(), 5, 0.5, 0.5, 0.5);
 
         new BukkitRunnable() {
