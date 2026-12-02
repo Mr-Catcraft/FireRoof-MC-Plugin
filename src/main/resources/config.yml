@@ -1,2 +1,24 @@
-nether-burn-height: 128
-overworld-burn-height: -65
+settings:
+  check-interval-ticks: 10
+  fire-duration-ticks: 30
+  heat-damage: 1.5
+  fire-resistance-protects: true
+
+worlds:
+  nether:
+    enabled: true
+    height: 128
+
+  overworld:
+    enabled: true
+    height: -65
+
+particles:
+  enabled: true
+  radius: 0.9
+  primary:
+    type: FLAME
+    count: 10
+  secondary:
+    type: ASH
+    count: 15

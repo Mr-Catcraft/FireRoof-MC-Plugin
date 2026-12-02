@@ -1,4 +1,21 @@
 name: Fireroof
-version: '1.0.0'
-main: mr_catcraft.Fireroof
+version: '1.1.0'
+main: dev.mr_catcraft.Fireroof
 api-version: '1.16'
+description: Scorches players with extreme heat on the Nether roof and below Overworld bedrock.
+author: Mr_Catcraft
+
+commands:
+  fireroof:
+    description: Main command for Fireroof
+    aliases: [fr]
+    usage: /fireroof reload
+    permission: fireroof.reload
+
+permissions:
+  fireroof.reload:
+    description: Allows reloading the Fireroof configuration
+    default: op
+  fireroof.bypass:
+    description: Protects the player from extreme heat zones
+    default: false
